@@ -1,0 +1,313 @@
+.delivery-journey {
+  --journey-progress: 0;
+  --journey-door-left: 0deg;
+  --journey-door-right: 0deg;
+  --journey-cargo-x: 0px;
+  --journey-van-x: 0px;
+  --journey-forklift-x: -730px;
+  --journey-forklift-opacity: 0;
+  --journey-forklift-payload-opacity: 1;
+  --journey-cargo-opacity: 0;
+  height: 340svh;
+  position: relative;
+  background: #282c25;
+}
+
+.journey-sticky {
+  height: 100svh;
+  min-height: 600px;
+  position: sticky;
+  top: 0;
+  overflow: hidden;
+  color: #f6f4ee;
+  background:
+    radial-gradient(ellipse at 75% 29%, rgba(190, 195, 145, .15), transparent 35%),
+    linear-gradient(145deg, #30352d 0%, #222720 72%);
+}
+
+.journey-heading {
+  position: absolute;
+  z-index: 2;
+  left: 9%;
+  top: 11%;
+}
+
+.journey-heading .eyebrow {
+  color: #b7baaa;
+}
+
+.journey-heading h2 {
+  margin: 0;
+  font-size: clamp(38px, 5vw, 65px);
+  font-weight: 500;
+  line-height: .99;
+  letter-spacing: -.07em;
+}
+
+.journey-heading h2 em {
+  font-family: var(--serif);
+  font-weight: 500;
+  letter-spacing: -.065em;
+  color: #d3d5c1;
+}
+
+.journey-card {
+  position: absolute;
+  z-index: 2;
+  top: 16%;
+  right: 9%;
+  width: min(295px, 28vw);
+  min-height: 154px;
+  padding: 21px 23px;
+  border: 1px solid rgba(246, 244, 238, .2);
+  background: rgba(37, 41, 34, .7);
+  backdrop-filter: blur(12px);
+}
+
+.journey-step {
+  font: 9px var(--mono);
+  letter-spacing: .12em;
+  color: #d6a083;
+}
+
+.journey-card h3 {
+  margin: 12px 0 7px;
+  font-size: 17px;
+  font-weight: 500;
+  letter-spacing: -.03em;
+}
+
+.journey-card p {
+  margin: 0;
+  max-width: 235px;
+  color: #c1c3b8;
+  font-size: 10px;
+  line-height: 1.8;
+}
+
+.journey-progress-dots {
+  display: flex;
+  gap: 5px;
+  margin-top: 16px;
+}
+
+.journey-progress-dots span {
+  width: 18px;
+  height: 2px;
+  background: rgba(246, 244, 238, .24);
+}
+
+.journey-progress-dots span.is-active {
+  background: var(--orange);
+}
+
+.journey-company {
+  position: absolute;
+  z-index: 2;
+  left: 9%;
+  bottom: 8%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.journey-company a {
+  margin-left: 12px;
+  padding: 11px 13px;
+  border: 1px solid rgba(246, 244, 238, .28);
+  font-size: 9px;
+  transition: background .2s, color .2s;
+}
+
+.journey-company a:hover {
+  color: var(--ink);
+  background: #f6f4ee;
+}
+
+.journey-company a span {
+  margin-left: 9px;
+  color: var(--orange);
+}
+
+.journey-art {
+  position: absolute;
+  right: 0;
+  bottom: 14%;
+  left: 0;
+  width: min(100%, 1260px);
+  margin: 0 auto;
+}
+
+.journey-scene-art {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.journey-sun {
+  fill: #d8c49b;
+  opacity: .7;
+}
+
+.journey-hill {
+  fill: #41483c;
+}
+
+.journey-ground {
+  fill: #555b4b;
+}
+
+.journey-road {
+  fill: url(#road);
+}
+
+.journey-road-line {
+  stroke: rgba(246, 244, 238, .3);
+  stroke-width: 2;
+  stroke-dasharray: 24 20;
+}
+
+.journey-van {
+  transform: translateX(var(--journey-van-x));
+}
+
+.journey-cargo {
+  opacity: var(--journey-cargo-opacity);
+  transform: translateX(var(--journey-cargo-x));
+}
+
+.journey-forklift-payload {
+  opacity: var(--journey-forklift-payload-opacity);
+  transform: translateY(24px);
+}
+
+.journey-door {
+  transform-box: view-box;
+}
+
+.journey-door-left {
+  transform-origin: 157px 177px;
+  transform: rotateY(var(--journey-door-left));
+}
+
+.journey-door-right {
+  transform-origin: 226px 177px;
+  transform: rotateY(var(--journey-door-right));
+}
+
+.journey-forklift {
+  opacity: var(--journey-forklift-opacity);
+  transform: translateX(var(--journey-forklift-x));
+}
+
+.scene-caption {
+  fill: #d4d7c8;
+  font: 9px var(--mono);
+  letter-spacing: 2px;
+}
+
+.journey-scroll-cue {
+  position: absolute;
+  right: 9%;
+  bottom: 9%;
+  color: #b9bcae;
+  font: 8px var(--mono);
+  letter-spacing: .12em;
+}
+
+.journey-scroll-cue span {
+  padding-left: 8px;
+  color: var(--orange);
+  font-size: 14px;
+}
+
+@media (max-width: 700px) {
+  .journey-sticky {
+    min-height: 560px;
+  }
+
+  .journey-heading {
+    left: 7%;
+    top: 8%;
+  }
+
+  .journey-heading .eyebrow {
+    margin-bottom: 15px;
+    font-size: 7px;
+  }
+
+  .journey-heading h2 {
+    font-size: clamp(36px, 10vw, 54px);
+  }
+
+  .journey-card {
+    top: 32%;
+    right: 7%;
+    width: min(260px, 74vw);
+    min-height: 130px;
+    padding: 15px 17px;
+  }
+
+  .journey-card h3 {
+    margin: 8px 0 5px;
+    font-size: 15px;
+  }
+
+  .journey-card p {
+    font-size: 9px;
+  }
+
+  .journey-progress-dots {
+    margin-top: 10px;
+  }
+
+  .journey-art {
+    bottom: 21%;
+    width: 130%;
+    left: -15%;
+  }
+
+  .journey-company {
+    left: 7%;
+    bottom: 6%;
+    gap: 8px;
+  }
+
+  .journey-company a {
+    margin-left: 3px;
+    padding: 9px 10px;
+    font-size: 8px;
+  }
+
+  .journey-scroll-cue {
+    right: 7%;
+    bottom: 7%;
+    font-size: 7px;
+  }
+
+  .scene-caption {
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 390px) {
+  .journey-company a {
+    font-size: 0;
+  }
+
+  .journey-company a span {
+    margin: 0;
+    font-size: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .delivery-journey {
+    height: 100svh;
+  }
+
+  .journey-door {
+    transition: none;
+  }
+}

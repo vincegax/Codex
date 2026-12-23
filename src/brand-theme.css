@@ -1,0 +1,265 @@
+:root {
+  --ink: #171516;
+  --paper: #f8f8f6;
+  --violet: #522d7d;
+  --orange: var(--violet);
+  --olive: #b6a5ca;
+}
+
+body {
+  color: var(--ink);
+  background: var(--paper);
+}
+
+::selection {
+  color: #fff;
+  background: var(--violet);
+}
+
+.brand-logo {
+  display: block;
+  width: 178px;
+  height: auto;
+}
+
+.site-header,
+.services {
+  background: var(--paper);
+}
+
+.hero {
+  background: #f1eef4;
+}
+
+.hero-grain {
+  background-image: radial-gradient(#9b89ae .55px, transparent .55px);
+}
+
+.art-sun {
+  background: #d7c9e2;
+}
+
+.art-orbit {
+  border-color: rgba(82, 45, 125, .17);
+}
+
+.orbit-two {
+  border-color: rgba(82, 45, 125, .12);
+}
+
+.parcel-front {
+  background: #bd8658;
+}
+
+.parcel-top {
+  background: #d1a174;
+}
+
+.parcel-side {
+  background: #996643;
+}
+
+.tape {
+  background: #ecd2a2;
+}
+
+.parcel-top::after {
+  position: absolute;
+  top: 0;
+  left: 45%;
+  width: 12%;
+  height: 100%;
+  content: "";
+  background: #ecd2a2;
+}
+
+.parcel-stamp,
+.parcel-route {
+  color: #f8f8f6;
+}
+
+.art-label {
+  color: #655672;
+}
+
+.hero-bottom {
+  color: #6d6573;
+}
+
+.intro-strip {
+  background: #ece7f1;
+}
+
+.service-grid,
+.service-card + .service-card {
+  border-color: #ded8e5;
+}
+
+.coverage {
+  color: var(--paper);
+  background: #28212f;
+}
+
+.coverage-art {
+  background: radial-gradient(ellipse at 50% 50%, #403449 0, #28212f 69%);
+}
+
+.map-ring {
+  border-color: rgba(225, 214, 235, .14);
+}
+
+.map-route {
+  background: rgba(225, 214, 235, .25);
+}
+
+.map-pin {
+  box-shadow: 0 0 0 7px rgba(82, 45, 125, .15);
+}
+
+.pin-b {
+  background: #a995c0;
+  box-shadow: 0 0 0 7px rgba(169, 149, 192, .15);
+}
+
+.promise {
+  background: #f0edf3;
+}
+
+.promise-list article,
+.promise-list article:last-child {
+  border-color: #d9d2e0;
+}
+
+.booking {
+  background: #ece7f1;
+}
+
+.booking-form {
+  background: #fbfafc;
+}
+
+.booking-form input,
+.booking-form select {
+  background: #fff;
+  border-color: #ded8e5;
+}
+
+.booking-form input:focus,
+.booking-form select:focus {
+  border-color: #765a96;
+  box-shadow: 0 0 0 2px rgba(82, 45, 125, .13);
+}
+
+.form-notice {
+  color: #3e3348;
+  background: #f1ecf5;
+  border-color: var(--violet);
+}
+
+.site-footer {
+  background: #221c28;
+}
+
+.footer-brand {
+  padding: 5px 8px;
+  background: var(--paper);
+  border-radius: 2px;
+}
+
+.footer-brand .brand-logo {
+  width: 170px;
+}
+
+.footer-top > p em {
+  color: #d8c8e5;
+}
+
+.footer-email:hover {
+  color: #c7b1db;
+}
+
+.journey-sticky {
+  color: var(--paper);
+  background:
+    radial-gradient(ellipse at 75% 29%, rgba(181, 152, 208, .18), transparent 35%),
+    linear-gradient(145deg, #392d41 0%, #211b25 72%);
+}
+
+.journey-heading h2 em {
+  color: #d8c8e5;
+}
+
+.journey-card {
+  border-color: rgba(216, 200, 229, .28);
+  background: rgba(30, 24, 34, .78);
+}
+
+.journey-step {
+  color: #c7b1db;
+}
+
+.journey-progress-dots span.is-active {
+  background: #a98ac6;
+}
+
+.journey-brand-logo {
+  display: block;
+  width: 178px;
+  height: auto;
+  padding: 4px 8px;
+  background: var(--paper);
+  border-radius: 2px;
+}
+
+.journey-sun {
+  fill: #d8c4e7;
+}
+
+.journey-hill {
+  fill: #4f4056;
+}
+
+.journey-ground {
+  fill: #493b50;
+}
+
+.journey-scene-art .journey-road-line {
+  stroke: rgba(235, 227, 241, .3);
+}
+
+.journey-brand-logo {
+  border: 1px solid rgba(82, 45, 125, .1);
+}
+
+.button-cream {
+  color: var(--ink);
+  background: #e8e0ef;
+}
+
+.button-cream:hover {
+  background: #f8f8f6;
+}
+
+.contact-icon {
+  border-color: #c9bdd4;
+}
+
+.scene-caption,
+.journey-scroll-cue {
+  fill: #e2dce8;
+  color: #e2dce8;
+}
+
+@media (max-width: 700px) {
+  .brand-logo {
+    width: 150px;
+  }
+
+  .footer-brand .brand-logo {
+    width: 160px;
+  }
+
+  .journey-brand-logo {
+    width: 148px;
+  }
+}
